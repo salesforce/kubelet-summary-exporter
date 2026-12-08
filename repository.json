@@ -1,0 +1,8 @@
+{
+  "name": "kubelet-summary-exporter",
+  "description": "Pipedrive fork of salesforce/kubelet-summary-exporter, a Prometheus exporter DaemonSet for per-pod ephemeral storage usage",
+  "owner": "DevOPS Tooling",
+  "type": "tool",
+  "status": "released",
+  "region-type": "null"
+}
